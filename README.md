@@ -45,7 +45,7 @@ A video file can also be used with `python main.py --source path\to\video.mp4`.
 
 ## Source and privacy
 
-The repository contains application source, installation scripts and tests. It excludes local databases, personal photos, logs, backups, virtual environments, executable builds and model weights. The application stores profile details locally in SQLite. Face images and embeddings are encrypted using the operator-protected key. Review the source and installation scripts before running them.
+The repository contains application source, installation scripts and tests. It excludes local databases, face datasets, logs, backups, virtual environments, executable builds and model weights. The dashboard preview includes a supplied portrait. The application stores profile details locally in SQLite. Face images and embeddings are encrypted using the operator-protected key. Review the source and installation scripts before running them.
 
 Recognition can produce false matches. Obtain informed consent, protect local storage and review applicable privacy requirements. Check the terms for the downloaded InsightFace models before use, particularly for commercial purposes. Model weights are not distributed here.
 
