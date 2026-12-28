@@ -1,0 +1,8 @@
+# Installed by install.bat on PCs with an NVIDIA GPU (CUDA 12 runtime libraries from pip).
+onnxruntime-gpu>=1.21
+nvidia-cuda-runtime-cu12
+nvidia-cublas-cu12
+nvidia-cudnn-cu12
+nvidia-cufft-cu12
+nvidia-curand-cu12
+nvidia-cuda-nvrtc-cu12

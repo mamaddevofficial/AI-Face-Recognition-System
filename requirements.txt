@@ -1,0 +1,8 @@
+# Core runtime. install.bat swaps "onnxruntime" for "onnxruntime-gpu" when an NVIDIA GPU is found.
+numpy>=1.26
+opencv-python>=4.9
+onnxruntime>=1.21
+PySide6>=6.6
+cryptography>=42.0
+psutil>=5.9
+nvidia-ml-py>=12.535
